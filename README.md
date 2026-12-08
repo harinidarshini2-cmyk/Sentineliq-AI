@@ -1,4 +1,4 @@
-# 🛡️ SentinelIQ
+# 🛡️ SentinelIQ-AI
 ### ML-Powered Cyber Threat Detection & Intelligence Platform
 
 **SentinelIQ** is an intelligent cybersecurity analytics platform that combines Machine Learning, Generative AI, anomaly detection, and Retrieval-Augmented Generation (RAG) to identify suspicious network activity, investigate potential threats, and generate meaningful security insights.
