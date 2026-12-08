@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+.streamlit/
+models/*.joblib
+models/*.json
+data/network_events.csv
+data/demo_network_events.csv
+.DS_Store
